@@ -1,1 +1,1 @@
-Welcome to the snipe-it wiki!
+Welcome to the snipe-it wiki! I'll have some docs for you soon.
