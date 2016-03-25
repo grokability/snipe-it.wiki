@@ -1,6 +1,6 @@
 Start phantomJS:
 
-`node_modules/.bin/phantomjs --webdriver=4444`
+`node_modules/.bin/phantomjs --webdriver=4444 --ignore-ssl-errors=true` 
 
 Run codeception:
 `./vendor/bin/codecept run`
