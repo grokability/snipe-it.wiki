@@ -1,1 +1,1 @@
-Welcome to the snipe-it wiki! I'll have some docs for you soon.
+Please see the official docs at https://snipe-it.readme.io
