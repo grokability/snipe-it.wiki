@@ -11,6 +11,8 @@
 
 ## Cron/Schedule Triggered
 
+### Admin Notifications
+
 - [x] `[mail]` asset report of assets that are about to become EOL
 - [x] `[mail]` license report of licenses that are expiring
 - [x] `[mail]` inventory report of inventory thresholds that are close to or below min
