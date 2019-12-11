@@ -4,3 +4,8 @@ Start phantomJS:
 
 Run codeception:
 `./vendor/bin/codecept run`
+
+Run just unit tests:
+
+`./vendor/bin/codecept run unit`
+
